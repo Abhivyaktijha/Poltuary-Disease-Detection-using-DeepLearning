@@ -1,0 +1,40 @@
+[2026-07-30 11:56:31,540:INFO:>>>>>>>stage Data Ingestion stage started<<<<<<<<]
+[2026-07-30 11:56:31,541:ERROR:[Errno 2] No such file or directory: 'config\\config.yaml']
+Traceback (most recent call last):
+  File "d:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 20, in <module>
+    obj.main()
+  File "d:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 11, in main
+    config=ConfigurationManager()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\config\configuration.py", line 9, in __init__
+    self.config=read_yaml(config_filepath)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects2026\PoultaryDisease\.venv\Lib\site-packages\ensure\main.py", line 849, in __call__
+    return_val = self.f(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\utils\common.py", line 37, in read_yaml
+    raise e
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\utils\common.py", line 30, in read_yaml
+    with open(path_to_yaml) as yaml_file:
+         ^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'config\\config.yaml'
+[2026-07-30 11:56:51,598:INFO:>>>>>>>stage Data Ingestion stage started<<<<<<<<]
+[2026-07-30 11:56:51,603:ERROR:[Errno 2] No such file or directory: 'config\\config.yaml']
+Traceback (most recent call last):
+  File "d:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 20, in <module>
+    obj.main()
+  File "d:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 11, in main
+    config=ConfigurationManager()
+           ^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\config\configuration.py", line 9, in __init__
+    self.config=read_yaml(config_filepath)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\Projects2026\PoultaryDisease\.venv\Lib\site-packages\ensure\main.py", line 849, in __call__
+    return_val = self.f(*args, **kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\utils\common.py", line 37, in read_yaml
+    raise e
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\utils\common.py", line 30, in read_yaml
+    with open(path_to_yaml) as yaml_file:
+         ^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: 'config\\config.yaml'

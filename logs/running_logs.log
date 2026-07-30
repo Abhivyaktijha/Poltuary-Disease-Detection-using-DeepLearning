@@ -1,3 +1,32 @@
 [2026-07-17 11:49:07,553:INFO:Welcome to my custom log]
 [2026-07-17 11:49:14,261:INFO:Welcome to my custom log]
 [2026-07-24 12:09:05,751:INFO:Welecome to my custome log]
+[2026-07-30 11:58:10,668:INFO:>>>>>>>stage Data Ingestion stage started<<<<<<<<]
+[2026-07-30 11:58:10,668:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-07-30 11:58:10,668:INFO:yaml file: params.yaml loaded successfully]
+[2026-07-30 11:58:10,678:INFO:created directory at: artifacts]
+[2026-07-30 11:58:10,678:INFO:created directory at: artifacts/data_ingestion]
+[2026-07-30 11:58:10,678:INFO:File already exist of size:~ 11361 KB]
+[2026-07-30 11:58:10,678:ERROR:'DataIngestion' object has no attribute 'extract_zip_file']
+Traceback (most recent call last):
+  File "D:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 20, in <module>
+    obj.main()
+  File "D:\Projects2026\PoultaryDisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 15, in main
+    data_ingestion.extract_zip_file()
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'DataIngestion' object has no attribute 'extract_zip_file'
+[2026-07-30 11:58:27,472:INFO:>>>>>>>stage Data Ingestion stage started<<<<<<<<]
+[2026-07-30 11:58:27,472:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-07-30 11:58:27,474:INFO:yaml file: params.yaml loaded successfully]
+[2026-07-30 11:58:27,474:INFO:created directory at: artifacts]
+[2026-07-30 11:58:27,474:INFO:created directory at: artifacts/data_ingestion]
+[2026-07-30 11:58:27,474:INFO:File already exist of size:~ 11361 KB]
+[2026-07-30 11:58:27,768:INFO:>>>>>> stage Data Ingestion stage completed <<<<<<<]
+[2026-07-30 12:02:52,504:INFO:Welecome to my custome log]
+[2026-07-30 12:03:02,504:INFO:>>>>>>>stage Data_Ingestion_Stage started<<<<<<<<]
+[2026-07-30 12:03:02,507:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-07-30 12:03:02,507:INFO:yaml file: params.yaml loaded successfully]
+[2026-07-30 12:03:02,507:INFO:created directory at: artifacts]
+[2026-07-30 12:03:02,507:INFO:created directory at: artifacts/data_ingestion]
+[2026-07-30 12:03:02,507:INFO:File already exist of size:~ 11361 KB]
+[2026-07-30 12:03:02,775:INFO:>>>>>> stage Data_Ingestion_Stage completed <<<<<<<]
