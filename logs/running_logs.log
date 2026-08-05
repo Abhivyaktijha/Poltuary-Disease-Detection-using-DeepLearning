@@ -30,3 +30,192 @@ AttributeError: 'DataIngestion' object has no attribute 'extract_zip_file'
 [2026-07-30 12:03:02,507:INFO:created directory at: artifacts/data_ingestion]
 [2026-07-30 12:03:02,507:INFO:File already exist of size:~ 11361 KB]
 [2026-07-30 12:03:02,775:INFO:>>>>>> stage Data_Ingestion_Stage completed <<<<<<<]
+[2026-08-05 11:48:45,055:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 11:51:58,360:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 11:51:58,373:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 11:51:58,379:INFO:created directory at: artifacts]
+[2026-08-05 11:53:26,475:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 11:53:26,480:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 11:53:26,482:INFO:created directory at: artifacts]
+[2026-08-05 11:53:26,487:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 11:54:56,931:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 11:54:56,934:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 11:54:56,936:INFO:created directory at: artifacts]
+[2026-08-05 11:54:56,937:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:33:21,517:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:33:21,573:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:33:21,579:INFO:created directory at: artifacts]
+[2026-08-05 16:33:21,581:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:34:44,546:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:34:44,549:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:34:44,550:INFO:created directory at: artifacts]
+[2026-08-05 16:34:44,551:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:40:57,044:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:40:57,065:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:40:57,070:INFO:created directory at: artifacts]
+[2026-08-05 16:40:57,072:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:43:11,334:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:43:11,345:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:43:11,348:INFO:created directory at: artifacts]
+[2026-08-05 16:43:11,351:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:44:35,911:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:44:35,915:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:44:35,918:INFO:created directory at: artifacts]
+[2026-08-05 16:44:35,919:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:45:28,506:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:45:28,507:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:45:28,511:INFO:created directory at: artifacts]
+[2026-08-05 16:45:28,512:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:45:28,791:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:46:01,925:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:46:01,927:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:46:01,928:INFO:created directory at: artifacts]
+[2026-08-05 16:46:01,929:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:46:02,233:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:48:06,942:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:48:06,947:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:48:06,950:INFO:created directory at: artifacts]
+[2026-08-05 16:48:06,951:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:48:07,539:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:48:25,752:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:48:25,754:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:48:25,756:INFO:created directory at: artifacts]
+[2026-08-05 16:48:25,758:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:48:26,085:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:49:53,469:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:49:53,473:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:49:53,475:INFO:created directory at: artifacts]
+[2026-08-05 16:49:53,477:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:49:53,811:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:51:32,785:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:51:32,810:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:51:32,816:INFO:created directory at: artifacts]
+[2026-08-05 16:51:32,820:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:51:33,552:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:52:12,200:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:52:12,203:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:52:12,205:INFO:created directory at: artifacts]
+[2026-08-05 16:52:12,207:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:52:12,578:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:53:14,718:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:53:14,720:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:53:14,722:INFO:created directory at: artifacts]
+[2026-08-05 16:53:14,723:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:53:15,012:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:53:48,018:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:53:48,020:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:53:48,022:INFO:created directory at: artifacts]
+[2026-08-05 16:53:48,023:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:53:48,286:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:54:01,686:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:54:01,689:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:54:01,690:INFO:created directory at: artifacts]
+[2026-08-05 16:54:01,691:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:54:02,029:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:54:49,679:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:54:49,681:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:54:49,683:INFO:created directory at: artifacts]
+[2026-08-05 16:54:49,684:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:54:49,986:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:55:39,977:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:55:39,979:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:55:39,980:INFO:created directory at: artifacts]
+[2026-08-05 16:55:39,981:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:55:40,236:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:56:29,435:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:56:29,437:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:56:29,439:INFO:created directory at: artifacts]
+[2026-08-05 16:56:29,440:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:56:29,774:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:56:30,461:WARNING:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-08-05 16:57:10,534:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:57:10,537:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:57:10,539:INFO:created directory at: artifacts]
+[2026-08-05 16:57:10,542:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:57:10,993:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:57:29,309:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 16:57:29,317:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 16:57:29,319:INFO:created directory at: artifacts]
+[2026-08-05 16:57:29,321:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 16:57:29,766:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 16:57:30,680:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 17:24:14,211:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:24:14,227:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:24:14,232:INFO:created directory at: artifacts]
+[2026-08-05 17:24:14,234:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 17:24:19,780:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 17:24:20,127:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 17:28:58,619:INFO:>>>>>>>stage Data_Ingestion_Stage started<<<<<<<<]
+[2026-08-05 17:28:58,623:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:28:58,625:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:28:58,626:INFO:created directory at: artifacts]
+[2026-08-05 17:28:58,627:INFO:created directory at: artifacts/data_ingestion]
+[2026-08-05 17:29:05,100:INFO:artifacts/data_ingestion/data.zip download with following info: 
+Connection: close
+Content-Length: 11634040
+Cache-Control: max-age=300
+Content-Security-Policy: default-src 'none'; style-src 'unsafe-inline'; sandbox
+Content-Type: application/zip
+ETag: "94de6eb75c49e7a710b04a7e5f645a50f565f1668e31ac2af419df7e33c23801"
+Strict-Transport-Security: max-age=31536000
+X-Content-Type-Options: nosniff
+X-Frame-Options: deny
+X-XSS-Protection: 1; mode=block
+X-GitHub-Request-Id: 5988:17A791:18C66A:3A3FD6:6A732586
+x-github-edge-region: centralindia
+Accept-Ranges: bytes
+Date: Wed, 05 Aug 2026 11:59:03 GMT
+Via: 1.1 varnish
+X-Served-By: cache-maa10241-MAA
+X-Cache: MISS
+X-Cache-Hits: 0
+X-Timer: S1785931143.766360,VS0,VE975
+Vary: Authorization,Accept-Encoding
+Access-Control-Allow-Origin: *
+Cross-Origin-Resource-Policy: cross-origin
+X-Fastly-Request-ID: 7881142d3667b56d2b311b4216a1bf74a76b6ad6
+Expires: Wed, 05 Aug 2026 12:04:03 GMT
+Source-Age: 1
+
+]
+[2026-08-05 17:29:05,558:INFO:>>>>>> stage Data_Ingestion_Stage completed <<<<<<<]
+[2026-08-05 17:29:05,559:INFO:>>>>>>>stage Prepare base model started<<<<<<<<]
+[2026-08-05 17:29:05,560:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:29:05,562:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:29:05,563:INFO:created directory at: artifacts]
+[2026-08-05 17:29:05,563:ERROR:'ConfigurationManager' object has no attribute 'get_prepare_base_model_config']
+Traceback (most recent call last):
+  File "d:\Projects2026\PoultaryDisease\main.py", line 19, in <module>
+    data_ingestion.main()
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\pipeline\stage_02_prepare_base_model.py", line 10, in main
+    prepare_base_model_config=config.get_prepare_base_model_config()
+                              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_prepare_base_model_config'
+[2026-08-05 17:30:30,573:INFO:>>>>>>>stage Data_Ingestion_Stage started<<<<<<<<]
+[2026-08-05 17:30:30,575:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:30:30,577:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:30:30,577:INFO:created directory at: artifacts]
+[2026-08-05 17:30:30,578:ERROR:'ConfigurationManager' object has no attribute 'get_data_ingestion_config']
+Traceback (most recent call last):
+  File "d:\Projects2026\PoultaryDisease\main.py", line 8, in <module>
+    data_ingestion.main()
+  File "d:\projects2026\poultarydisease\src\cnnClassifier\pipeline\stage_01_data_ingestion.py", line 12, in main
+    data_ingestion_config=config.get_data_ingestion_config()
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AttributeError: 'ConfigurationManager' object has no attribute 'get_data_ingestion_config'
+[2026-08-05 17:32:41,436:INFO:>>>>>>>stage Data_Ingestion_Stage started<<<<<<<<]
+[2026-08-05 17:32:41,439:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:32:41,441:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:32:41,442:INFO:created directory at: artifacts]
+[2026-08-05 17:32:41,443:INFO:created directory at: artifacts/data_ingestion]
+[2026-08-05 17:32:41,445:INFO:File already exist of size:~ 11361 KB]
+[2026-08-05 17:32:42,541:INFO:>>>>>> stage Data_Ingestion_Stage completed <<<<<<<]
+[2026-08-05 17:32:42,541:INFO:>>>>>>>stage Prepare base model started<<<<<<<<]
+[2026-08-05 17:32:42,544:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-08-05 17:32:42,549:INFO:yaml file: params.yaml loaded successfully]
+[2026-08-05 17:32:42,551:INFO:created directory at: artifacts]
+[2026-08-05 17:32:42,553:INFO:created directory at: artifacts/prepare_base_model]
+[2026-08-05 17:32:43,535:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 17:32:43,907:WARNING:TensorFlow GPU support is not available on native Windows for TensorFlow >= 2.11. Even if CUDA/cuDNN are installed, GPU will not be used. Please use WSL2 or the TensorFlow-DirectML plugin.]
+[2026-08-05 17:32:43,982:WARNING:You are saving your model as an HDF5 file via `model.save()` or `keras.saving.save_model(model)`. This file format is considered legacy. We recommend using instead the native Keras format, e.g. `model.save('my_model.keras')` or `keras.saving.save_model(model, 'my_model.keras')`. ]
+[2026-08-05 17:32:44,334:INFO:>>>>>> stage Prepare base model completed <<<<<<<]

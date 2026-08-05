@@ -1,0 +1,5 @@
+[2026-07-30 11:48:36,684:INFO:yaml file: config\config.yaml loaded successfully]
+[2026-07-30 11:48:36,703:INFO:yaml file: params.yaml loaded successfully]
+[2026-07-30 11:48:36,707:INFO:created directory at: artifacts]
+[2026-07-30 11:48:36,709:INFO:created directory at: artifacts/data_ingestion]
+[2026-07-30 11:48:36,712:INFO:File already exist of size:~ 11361 KB]
